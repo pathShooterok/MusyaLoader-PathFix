@@ -55,19 +55,16 @@ Space Station 14 launcher fork with client-side patching and resource pack suppo
 - Dump ресурсов/ассетов (через Resource Dumper) + кнопка открытия папки дампов.
 
 #### Обновления лаунчера
-- Встроенный раздел обновлений лаунчера.
-- Выбор GitHub-репозитория обновлений.
-- Фильтры `Release / Pre-Release / All`.
-- Установка выбранной версии из списка.
-- Автообновление и уведомления об обновлениях.
+- Самообновление и проверка версии в этой копии отключены, вкладка обновлений скрыта.
 
 ### Быстрый старт (сборка)
-1. Установить `.NET 10 SDK`.
-2. Клонировать репозиторий с сабмодулями:
-   `git clone --recurse-submodules https://github.com/EVA-111/MusyaLoader.git`
-3. Собрать:
-   `python publish.py`
-4. Распаковать архив из `PublishFiles` и запустить.
+1. Установить [.NET 10 SDK](https://dotnet.microsoft.com/ru-ru/download).
+2. Скачать репозиторий (**Code → Download ZIP**) или клонировать:
+   `git clone https://github.com/pathShooterok/MusyaLoader-PathFix.git`
+3. Открыть терминал в папке проекта и собрать:
+   `dotnet build SS14.Launcher -c Release`
+   `dotnet build SS14.Loader -c Release`
+4. Запустить `SS14.Launcher\bin\Release\net10.0\SS14.Launcher.exe`.
 
 ### Resource Packs: документация
 
@@ -175,19 +172,16 @@ Resources/
 - Resource dump mode + quick open for dump directory.
 
 #### Launcher updates
-- Built-in launcher update tab.
-- Custom GitHub repository source.
-- `Release / Pre-Release / All` filtering.
-- Install selected version from list.
-- Auto-update and update notifications.
+- Self-update and the version check are disabled in this copy; the update tab is hidden.
 
 ### Quick build
-1. Install `.NET 10 SDK`.
-2. Clone with submodules:
-   `git clone --recurse-submodules https://github.com/EVA-111/MusyaLoader.git`
-3. Build:
-   `python publish.py`
-4. Unzip from `PublishFiles` and run.
+1. Install the [.NET 10 SDK](https://dotnet.microsoft.com/download).
+2. Download the repository (**Code → Download ZIP**) or clone it:
+   `git clone https://github.com/pathShooterok/MusyaLoader-PathFix.git`
+3. Open a terminal in the project folder and build:
+   `dotnet build SS14.Launcher -c Release`
+   `dotnet build SS14.Loader -c Release`
+4. Run `SS14.Launcher\bin\Release\net10.0\SS14.Launcher.exe`.
 
 ### Resource Packs: documentation
 
